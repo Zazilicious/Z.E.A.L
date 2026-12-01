@@ -1,4 +1,4 @@
-# ZazIDE
+# Z.E.A.L
 
 Simple FOSS text editor written in python using the Tkinter library
 
